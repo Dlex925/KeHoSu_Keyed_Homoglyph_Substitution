@@ -1,0 +1,69 @@
+The message from Earth had been arriving for eleven days, and on the twelfth morning the colony council put the question to the settlement. Ares Settlement had 4,212 residents, and every one of them had a terminal in their habitat pod, a ballot on the screen, and a choice to make before the sun set over the red plains.
+
+Councilor Tamsin Okafor read the question aloud in the commons, where the wind outside rattled the shutters and the lamps threw warm circles on the composite floor. "Shall Ares Settlement transmit a reply to the Earth authority that has been calling us since the sixth of March?"
+
+Someone at the back of the room laughed. It was not a cruel laugh, only a tired one. Tamsin waited for it to pass.
+
+The call itself was simple. It came on a narrowband channel that had been dormant for thirty years, a repeating burst of structured data that the orbital relay had first detected by accident. The engineers had decoded its header in a day. It carried a sender ID that matched a registry entry for the Terran Continental Authority, a body dissolved under the Resettlement Accords, and no one on Mars had spoken to it since the first ships landed. The signal asked three things: whether the settlement was still operating, whether it had a functioning reactor, and whether it would respond.
+
+It asked for nothing else. There was no request for resources, no demand for allegiance, no threat. Just three questions, repeated every six hours in a patient loop.
+
+The council had argued about it for a week before deciding to hand the choice to the people who would live with the consequences. That was the principle the settlement had been founded on: decisions that affected everyone would be made by everyone. It had been a good principle when the colony was three hundred people in a dome. It was less comfortable now that the decision could change the shape of their lives.
+
+Kenji Mori stood first. He ran the hydroponics cooperative on the east side and had a voice that carried without effort. "We know what happens if we answer," he said. "Earth wants us back under the Authority. Taxes, quotas, command structures. Every person who came here to get away from that is going to have to decide whether to give it up."
+
+"We don't know that," said a woman near the front. Her name was Lerato Achebe, and she was a geologist who had spent six years mapping the Hellas basin. "We don't know anything about them. Eleven days of a loop that asks whether we're alive. That's not a demand. That's a greeting."
+
+"Or it's a trap. To see if we're still here, so they know where to aim."
+
+"Aim what?"
+
+Kenji opened his hands. "I don't know. That's the point. We don't know what they are anymore."
+
+The argument went on through the afternoon. People stood and sat and stood again. Some spoke of the old days, when the Authority sent supply ships every quarter and the colony depended on them for everything from medicine to replacement seals. Others spoke of the years after the Accords, when the ships stopped coming and the settlement learned to make bricks from regolith and air from the ice under the north pole. There were people in the commons who had been born here and had never seen Earth except as a blue dot in the observation window, and for them the call was an abstraction. And there were people who had come on the last transport, twenty-two years ago, who still carried photographs of their parents in their pockets, and for them the call was a door.
+
+Ruth Ellery, the settlement's oldest resident, asked for the floor. She did not stand. She did not need to.
+
+"I want to know who is asking," she said. "Not the Authority. The people. Is there anyone left on Earth who remembers us?"
+
+Nobody had an answer. The relay engineers could not say whether the sender was the Authority's successor, a private company, or an automated system left running from a previous century. They could say only that the signal was real, that it had been transmitted from the inner system, and that it was getting stronger.
+
+"Stronger?" Tamsin asked.
+
+"Their power has gone up," said the relay chief, a thin man named Bisset who had not slept well in days. "Not much. A few percent a month. Like they're preparing to talk for longer."
+
+That silenced the room for a while.
+
+The vote opened at sunset. Tamsin watched the numbers climb on the display above the dais while the lamps flickered and someone in the back started making tea. The first hundred votes came in almost all yes. Then the no votes began to gather, the yes votes slowed, and for a time the two numbers traded places like sparring partners.
+
+At one point Lerato came up and stood beside her. "You know what I want," she said quietly.
+
+"I think so."
+
+"I want to answer. I want to say yes, we're here, the reactor is running, the greenhouses are full, and we have buried four hundred people in the north field and we are still making bricks. I want them to know. But I'm afraid of what we'll be agreeing to when we say it."
+
+"Me too."
+
+"Then why are you still standing here?"
+
+"Because if I sit down, I've already decided," Tamsin said.
+
+The results came in after midnight, when most of the children had gone to bed and the tea had gone cold. Yes, 2,087. No, 1,914. Abstentions, 211. The margin was less than fifty votes, and the clerk read the total twice before anyone believed it.
+
+The vote was not a mandate. It was a split. The settlement would answer, but the reply would carry a condition the council had written and ratified by the same narrow margin: the transmission would contain only the three facts the Earth signal had asked for, and nothing more. No names. No coordinates. No offer of anything.
+
+Kenji was the first to leave. He stopped at the door and looked back at Tamsin. "We just sent the first honest thing anyone has said to Earth in thirty years," he said.
+
+"Or the last," Tamsin said.
+
+He nodded, as though she had said something he already knew, and went out into the dark.
+
+The reply went out at dawn. Bisset's team keyed the transmitter, and the signal leaped from the relay dish toward a sky so far away that even light would take almost twenty minutes to reach the inner system. Then the whole settlement waited, sitting in the commons or standing on the observation deck, watching the sun come up pale and cold over the plain.
+
+Nobody knew whether the signal would be heard, or understood, or answered. But on the screens in every habitat pod, three lines were displayed in plain text, one under the other:
+
+The settlement is operating.
+The reactor is functioning.
+We are still here.
+
+Ruth read them from her chair by the window and nodded once. "Good," she said. "Now let's see what they do with it."

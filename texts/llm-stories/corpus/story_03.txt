@@ -1,0 +1,71 @@
+Detective Sergeant Iris Kowalczyk had investigated burglaries, arson, a pension fraud involving three hundred retirees and a stolen kayak, and once a dispute over a garden gnome that went all the way to court. She had never investigated a theft at a museum. When the call came in from the Harrowgate Museum of Natural History at seven in the morning, she assumed it was a prank.
+
+"Nothing has been taken," said the director, Dr. Alan Sayer, when she arrived. He was a tall, stooped man in a corduroy jacket with leather elbows, and he was pacing the marble foyer with a clipboard held against his chest like a shield. "That's the problem. Nothing has been taken, and yet I'm certain something is wrong."
+
+"Why are you certain?"
+
+"Because of the heron."
+
+The heron was on the second floor, in a glass case in the room devoted to Victorian collecting. Iris had walked past it on a school trip twenty years earlier. It was a small figure, perhaps twelve centimetres tall, carved from a pale green jade that had gone nearly translucent at the edges, with a spread of wings so fine they seemed to hold light. A brass plaque beneath it read: Heron in flight, Qing dynasty, gift of the Aldous estate, 1931.
+
+"It's the only one of its kind in the country," Sayer said. "Every visitor who comes through this building stops in front of it. Last night the alarm was armed. The case was locked. The humidity logs are unbroken. Our inventory officer checked every object in the building at six o'clock this morning against the catalogue photographs, and every item is present and correct."
+
+"Then what's wrong?"
+
+Sayer hesitated. "The heron is wrong."
+
+Iris looked at the case for a long time. The jade sat on its black velvet cushion, wings raised. It looked exactly like the photograph in the catalogue Sayer handed her, a thick glossy volume with a green cover.
+
+"It looks fine to me," she said.
+
+"It looks perfect," said Sayer. "That's what troubles me. Mrs. Edith Aldous, the donor's granddaughter, came in last week to see it. She's eighty-four, and she sat on that bench for twenty minutes. Afterwards she told me the heron was lighter than she remembered, and the wings were cut differently. Her grandmother kept it on a windowsill, and the light used to come through the left wing in a particular way. I thought she was being sentimental. Then I started to think she might be right."
+
+"Has anyone examined it?"
+
+"Our conservator checked it this morning with a loupe and a UV lamp. She says the jade is the right colour and the carving is consistent with the period. She says it's either the real object or the finest copy she has ever seen." He pressed his lips together. "And she can't tell which."
+
+Iris asked to see the case, the lock, the sensor logs, the security footage, and the list of everyone with access to the second floor over the past six months. Sayer produced all of it, and for the next four hours she sat in a cramped office with a cup of cold coffee and went through the paper trail.
+
+The footage was no help. The camera in the Victorian room had recorded the heron case every night, and every night it stayed shut. The only person who had opened it in the past year was a conservator named Priya Dhillon, who had cleaned the cushion in March and logged the event in the maintenance book. Iris checked the log against the sensor data. The times matched.
+
+It was the digital inventory that interested her. Three years earlier the museum had hired a contractor to photograph and laser-scan every object in the collection, and the scans were stored on a server in the basement. Iris asked to see the file for the heron.
+
+It was there, timestamped fourteen months earlier. It contained a three-dimensional model accurate to a fraction of a millimetre. Iris turned it slowly on the screen. The left wing was a hair thinner at the trailing edge than the right, so that light passed through it at a slightly different angle, exactly as Mrs. Aldous had described.
+
+Then she found a second file. It had been created eleven days earlier, under a user account registered to the insurance firm that had valued the collection the previous spring. It was a scan of the heron, and it was nearly identical to the first. The differences were tiny, and almost none of them would show in a photograph. But the left wing in this version was thinner still, by a fraction of a millimetre, and it matched the way the light had fallen on the windowsill decades ago.
+
+She went looking for the man whose account it was.
+
+His name was Julian Frane, and he worked from a converted warehouse on the edge of the docks. He was younger than she had expected, with silver hair and an easy smile, and he did not seem surprised to see her.
+
+"You've found the heron," he said.
+
+"I've found two of them," said Iris. "One in the museum and one on your server. Which one did you make?"
+
+Frane sat back. "I made the copy, obviously. I didn't steal the original. You can check my movements, my bank records, everything. I've never been near Harrowgate on a Tuesday."
+
+"You don't need to be near it," said Iris. "You just need the scan. And someone to walk past that case with a laser and a clipboard, measuring things for a survey that never existed."
+
+For a moment Frane said nothing. Then he laughed softly, almost with relief. "The funny thing is that nothing's missing. The museum is perfectly intact. Sayer will go on telling everyone his heron is the real one, and in a sense he'll be right. I just wanted to find out whether anyone would notice."
+
+"Where is the real one?"
+
+"Crated, I imagine, by now. There's a collector in Geneva who has wanted it for twenty years. He doesn't care about the museum or the plaque or the Aldous family. He cares about the jade. The paperwork says the heron is still in Harrowgate, and the heron is still in Harrowgate, in a sense." He smiled. "Whoever wrote the rules for valuation never thought to ask what an object is actually for."
+
+Iris looked at him for a long moment. Then she called the port authority and asked them to hold any crate leaving the country under a museum loan code. When she hung up, she felt a small, sour satisfaction at having found the one thing that had gone missing.
+
+It was in a wooden case on a container ship bound for Rotterdam, labelled PLASTER CAST, FRAGILE, DO NOT STACK. Customs opened it on the quayside that afternoon, under a flat grey sky. Inside, nested in foam and wrapped in tissue, was a small green heron with its wings raised, its edges glowing faintly in the light.
+
+Sayer came down to see it. He stood with his hands in his pockets and looked at the heron for a long time without speaking.
+
+"It's the real one," he said finally.
+
+"I think so," said Iris.
+
+"Then what's on my case?"
+
+"A copy that's better than the original," she said. "Which means nobody will ever know the difference, unless someone looks very closely and remembers how the light used to fall."
+
+Sayer nodded slowly. Then he said, very quietly, "Mrs. Aldous will be glad. She always said it was the wings that mattered."
+
+Iris did not reply. She watched the crate being lifted onto a flatbed, its contents wrapped again in tissue, and thought about the inventory officer who had checked every object at six o'clock that morning and found everything exactly where it ought to be. Nothing had been stolen. The museum still had its heron. It was simply not the one the Aldous family had given, and the only people who would ever know that were the three of them, standing in the grey light on the quayside.

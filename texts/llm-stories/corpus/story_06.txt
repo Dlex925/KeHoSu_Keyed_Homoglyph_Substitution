@@ -1,0 +1,51 @@
+Dr. Ines Okonkwo-Hale had been the ship's only botanist for eleven years, which meant she was the only person aboard who cared what grew in the hydroponic bays, and in all that time nothing had ever surprised her. The plants did what the manifest said they would do. Wheat came up in forty days. Beans climbed their strings. The sweet potatoes sprawled across the trays as if they had always intended to take over the place, and she loved them for it. Predictability was the whole point of a closed system. Every seed on the Meridian had been catalogued before departure, sequenced, logged, and stored in the vault at the bottom of Deck Nine, and every one of them had a known germination window, a known light requirement, and a known end.
+
+So when she walked into Bay Four on a Tuesday in the middle of the night cycle and saw a green shoot pushing up through the drainage grate in the corner, she assumed someone had dropped a bean.
+
+She knelt beside it with her flashlight. The shoot was about four centimeters tall. It had two leaves, pale and serrated, with a faint silver vein running down the center of each. It was not a bean. She knew every bean in the manifest, and none of them had leaves like that. She pulled her sample kit from her belt, tilted the flashlight, and realized the grate was clean. The maintenance crew had scrubbed it three days ago, the way they did every week. Whatever was growing there had not come from a seed lying on top of the grate. It had come up from beneath.
+
+Beneath was the reclamation sump. Beneath that was the rock layer that formed the outer hull ballast, packed in during construction and never opened since. Nothing could grow there. There was no light, no water except what seeped through the filter media, and no nutrients except the ones the sump's microbial colony had been designed to break down and recycle.
+
+She took the sample, sealed it, and sat back on her heels. Her heart was doing something unpleasant.
+
+In the morning she brought the sample to the lab and ran the sequencing herself, because she did not trust the automated pipeline to tell her anything she did not already expect. The results came back in four hours. The plant was a flowering species in the Asteraceae family. Its genome was not in the manifest. It was not in any of the reference libraries the ship carried, and when she ran the markers against the backup archive, it matched nothing at all.
+
+Except that it did match something, though not perfectly. Three of the ribosomal sequences lined up with a cultivar she recognized from her graduate work, a drought-tolerant composite grown in the high deserts of the old world, long before the Meridian was a drawing on anyone's table. The cultivar was listed as extinct in the ship's historical database. Its seeds had never been stored. Nobody had thought they were worth bringing.
+
+She stared at the screen for a long time.
+
+The next step was obvious, and she disliked it. She had to tell the captain. Captain Ruiz was a careful man who had spent twenty years keeping a ship full of people alive by refusing to take anything on faith, and he listened to her the way she imagined he listened to a bad engine noise, with his head tilted and his hands folded on the table.
+
+"You're saying a plant grew out of the ballast," he said.
+
+"I'm saying a plant grew out of the ballast, its DNA says it should be dead, and it's a species we never carried."
+
+"Could someone have smuggled it aboard?"
+
+"Someone would have had to pack it into the hull before launch, Captain, before the ballast was sealed. And even then, it would have had to survive eighteen years in the dark without water."
+
+He was quiet. "Could it be a contaminant? Something from the sump colony mutating?"
+
+"That's what I'd check first, and it's what I'm checking. But the sump colony doesn't produce leaves, and it doesn't produce chloroplasts, and this thing has both."
+
+That afternoon she went back down to Bay Four with two technicians and a portable scanner. They lifted the grate. Beneath it was a narrow gap between the bay floor and the ballast wall, and in the gap, feeding on nothing she could identify, were eleven more shoots. Some were a few centimeters tall. One had already flowered: a small, pale head with a ring of petals the color of old paper. The air in the gap smelled of rain, which was impossible, because the Meridian had no rain and no way to make any.
+
+The technician beside her, a young man named Teodor who had joined the crew as a welder and taught himself enough biology to be useful, leaned close to the flower and frowned. "It's warm," he said. "Feel it."
+
+She put her hand near the bloom. He was right. The flower was warmer than the air by a few degrees, the way a living thing is warm.
+
+Over the following weeks she tracked the growth. The shoots did not behave like any plant in her records. They grew toward the ballast wall rather than toward the light panels overhead. They sent fine pale roots into the cracks of the rock, and where the roots touched it, the rock seemed to darken slightly, as if something were being drawn out of it. She measured the moisture content of the gap every morning, and every morning it was higher than the day before, though no water line ran there and the condensation loops were all accounted for.
+
+The worst part was the seeds. By the end of the first month there were hundreds of them, tiny, dry, and silver, scattered across the bay floor like dust. She counted them under the microscope and found that each one carried the same markers she had found in the first sample, and that inside each was a small cluster of cells that was already dividing.
+
+The council met in emergency session. Captain Ruiz laid out the options, which were few. They could destroy the growth and sterilize the gap. They could seal it and study it from a distance. Or they could try to understand what was happening and decide afterward.
+
+Ines argued for the third option, and to her surprise, so did most of the council. The Meridian had been built to carry people, not ideas, and in eighteen years the people aboard had grown bored, anxious, and sometimes desperate for something that did not follow the rules. The plant was not a threat anyone could see. It was a question.
+
+She did not know yet what the answer was. She knew only that the soil on the Meridian had been sterile when they left Earth, that something in the dark beneath the ship had been growing for longer than anyone had been counting, and that the thing it had chosen to grow was a plant that had died out before any of them were born.
+
+On the last night of the month she went back to Bay Four alone. The gap had widened. The flowers had opened fully, and their petals were turned toward the wall, toward the place where the rock was darkening, as though they were listening to something on the other side. She sat on the grate and watched them for a long time.
+
+Then she took out her notebook and began the report she would have to give. She wrote carefully, the way she had been trained to write everything, because she understood that it would be read by people who needed to believe it.
+
+The plant should not be able to grow here, she wrote. It does anyway. We are going to have to learn why.

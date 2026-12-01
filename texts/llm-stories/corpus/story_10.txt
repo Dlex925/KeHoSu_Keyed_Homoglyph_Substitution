@@ -1,0 +1,77 @@
+The fault had been found by a machine, but it was Marisol Dunne who had to go down and find out what the machine was trying to say. The cable ran two thousand kilometers across the abyssal plain, a bundle of fiber and copper sheathed in polyethylene and armor wire, laid in 1998 and repaired so many times that its service records read like a family tree. Somewhere near kilometer 1,140, the signal began to degrade. The surface stations reported a steady rise in bit errors, then a cluster of dropouts, then nothing at all on the eastern leg.
+
+The ship was the Corvina Reach, a cable-repair vessel with a crew of forty and a remotely operated vehicle named Sable that could reach four thousand meters and stay there for six hours. Marisol was the lead splicing engineer. She had spent twenty-two years on cable ships and had done most of her work in the dark, with the water pressing on the other side of the hull and the only voice in her ear belonging to a pilot she could not see.
+
+They found the damage at 3,847 meters. Sable's lights swept across a stretch of seabed that looked, at first, like nothing: pale silt, a few scattered rocks, a drift of something that might have been sponge. Then the lights caught the cable, bent into an unnatural loop where something heavy had dragged across it. The armor had split open in a ragged spiral. Inside, the fiber was intact, but the copper conductor had been crushed flat.
+
+"Probably a slump," said Oren Vale, the ship's surveyor, over the link. "The slope gives sometimes. Drags a bit of sediment and everything under it goes with it."
+
+"Probably," Marisol said. She did not like the word.
+
+The repair took three days. They cut out the damaged section, lifted the ends to the surface in long, careful arcs, and fused in four hundred meters of new cable. The splice was Marisol's work. She had done a thousand of them and knew the rhythm of it: heat, pressure, cool, test. Her hands moved on their own while she watched the monitor, and her mind drifted in the quiet of the splice room, where the only sounds were the hum of the fusion unit and the steady tick of the cooling fans.
+
+It was on the third night, while she was running the continuity test, that she heard the music.
+
+It came through the monitoring headset the technicians used to listen for faults in the line. The headset was designed to pick up the acoustic signatures of strain in the cable, the ticks and hisses that meant something was shifting under load. Marisol had heard them a thousand times. This was different. It was faint, almost lost under the hiss of the sea, and it rose and fell in a pattern too regular to be random. A pulse. Then a second tone, lower, sliding up to meet the first.
+
+She pulled the headset off and stared at the equipment. The fans kept ticking. The fusion unit kept humming. When she put the headset back on, the static was still hissing softly, the way static always did.
+
+The pattern was still there. It was a melody, she was almost certain of that now. Three notes, then four, then a long descending phrase that resolved on a note that sounded like a question. It was not any music she knew. It had no obvious key and no steady beat, but it had shape and repetition, the way a song does when someone is trying to remember it.
+
+"Oren," she said into the ship's intercom. "Are you hearing this?"
+
+"Hearing what?"
+
+"The cable. Listen to the line on channel nine."
+
+There was a long pause, and then his voice came back, quieter. "I hear it. I thought it was the ship."
+
+"It's not the ship. Can you record it?"
+
+"Already recording."
+
+They listened together for an hour. The music did not change much. It repeated, loosened, slipped into a higher register, then folded back into the first phrase, as if it were searching for a way out of itself. Oren ran the recording through a spectral analyzer and reported that the signal had almost no energy above two kilohertz and almost none below eighty hertz, which was exactly the band the cable's own strain sensors were built to ignore. It had been there all along, he said, hidden in the margin of the instruments meant to catch it.
+
+"Could be electrical noise coupling into the line," he said. "It happens."
+
+"Noise doesn't resolve," Marisol said. "Noise doesn't end on a question."
+
+"No," he admitted. "It doesn't."
+
+The next morning the captain called a meeting in the galley. Captain Ingrid Halvorsen was a practical woman who had sailed the North Sea before she came to abyssal survey work, and she listened to the recording twice with her arms folded and her face unreadable. Then she asked the question everyone had been avoiding.
+
+"Is it coming from the cable, or from somewhere else, using the cable?"
+
+"We don't know," Marisol said. "The signal is strongest at the splice point. That's where the new fiber is."
+
+"Could you have made it?"
+
+"I made the splice. I didn't make the music."
+
+Halvorsen almost smiled. "Fair enough."
+
+Company protocol was clear. Anomalous acoustic signatures were to be logged, reported to the survey office, and ignored unless they affected performance. The cable's performance was fine. The continuity test had passed, and the signal was clean from end to end. There was no reason to delay the handover, no reason to keep the ship on station another day, no reason to do anything except finish the job and go home.
+
+But Marisol kept thinking about the crushed copper, and the slump that Oren had blamed, and the cable bent into that loop as if something heavy had been dragged across it, carefully, over and over, until the armor split. She thought about the pale shapes in the silt at the edge of Sable's lights. She thought about the long descending phrase that ended on a question.
+
+On the fourth day she asked to take Sable down alone.
+
+Halvorsen refused at first. The vehicle's protocol required two pilots at all times. Marisol argued that she could handle the controls, that she had spent more hours in the splice room than anyone on the ship, and that she only wanted to see the seabed around the damage with her own eyes. Oren offered to go with her. In the end the captain agreed on the condition that Oren stay at the surface console and keep the link open.
+
+Sable went down through the black water for two hours and forty minutes. The light faded from green to blue to nothing. At four thousand meters the lamps came on and the seabed resolved into silt and stone and, scattered across it like fallen leaves, a field of pale, branching things Marisol had no name for. They were not sponges. They did not move when the thrusters pushed past them. But they were arranged in a loose circle around the splice point, and each one was bent toward the cable.
+
+"Do you see that?" Oren asked over the link.
+
+"I see it."
+
+The music came through the headset again, louder now, close enough that she could feel the rhythm in her teeth. She let the vehicle drift toward the nearest of the branching things and touched it lightly with the manipulator arm. The thing gave, very slightly, and a faint pulse ran through the silt. The melody rose to meet it, and held.
+
+Marisol sat in the pilot's chair four thousand meters below the surface and did something she had not done in twenty-two years of working the deep. She stopped trying to fix anything. She just listened.
+
+The phrase came around once more, the descending line that ended on a question. This time she thought she understood it. It was not asking whether the cable was broken. It was asking whether anyone was still there to hear.
+
+She keyed the link. "Oren," she said. "Tell the captain we need another day."
+
+"Why?"
+
+She looked at the pale branching shapes in the light, at the bent cable, at the splice she had made with her own hands. "Because somebody down here is answering," she said, "and I think we should find out what they're saying before we cut the line."

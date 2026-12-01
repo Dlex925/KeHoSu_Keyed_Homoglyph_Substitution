@@ -1,0 +1,79 @@
+Professor Amara Vance had been called to the Institute on a Monday, and she had expected a conference about funding, or a dispute about a grant, or possibly a retirement party she had not been told about. Instead she was led down three flights of stairs into a room with no windows, where a technician in a white coat handed her a single sheet of paper and said, "This came in four years ago. It's the first word."
+
+The sheet had one word printed in the center. The word was "ash."
+
+She read it twice. "That's all?"
+
+"That's all. It arrived at 14:07 Universal on the fourth of March, four years ago, on the array's long-band frequency. The signal lasts about nine seconds. There's a carrier, a modulation, and then a silence that lasts exactly three hundred and sixty-five days, give or take an hour. Then the next word."
+
+"Four years of silences."
+
+"Four years, four words." He pulled a second sheet from the folder. "This one came a year later. Same carrier, same timing. It's a single word, and it looks like a noun, but we can't agree on what it refers to."
+
+The second word was "river."
+
+Amara sat down. She had spent her career on the reconstruction of dead languages, the roots of Proto-Indo-European, the grammar of Linear B, the syntax of tongues that survived only in fragments on clay and stone. She knew how to work from incomplete evidence. But she had never been asked to work from evidence that arrived this slowly, and she could feel the weight of it pressing on her ribs. A sentence was usually a few seconds of speech. This was a sentence stretched across years, and every word in it was a cliff.
+
+"Where's the source?" she asked.
+
+"Roughly eleven light years out, near a red dwarf the astronomers call Kessler's Star, after the man who catalogued it. There's nothing else in that region that we've found. No planets with liquid water, no technological signatures, nothing except the one transmitter that's been broadcasting for at least fifty years, and possibly much longer."
+
+"Eleven years each way," Amara said. "So whoever is sending this knows we'll answer in twenty-two."
+
+"Or they know nothing about us, and they're just broadcasting into the dark, one word at a time."
+
+"Or they're doing it deliberately, because they've thought about how slowly we can hear."
+
+The technician said nothing. He had clearly thought about it too.
+
+The Institute gave her a team: a mathematician who specialized in information theory, a sound engineer, two computational linguists, and a woman named Kavya Doss, who had spent a decade on the interpretation of whale song and had, Amara said, the patience of a stone. They worked in shifts, because the work could not be rushed, and they built a database of every word in every human language they could access, looking for matches.
+
+The problem was not finding matches. The problem was that a single word could mean almost anything. "Ash" could be the residue of fire, a tree, a surname, the color gray, or the act of burning something down. "River" could be a body of water, a flow, a direction, a passage, or a person's name. Language was not a list of labels. It was a network, and a network with only a few nodes was nearly impossible to read.
+
+Amara tried a different approach. If the sender had chosen these words deliberately, then their order mattered as much as the words themselves. Each word might be a response to the one before it, or at least a reaction to the same conditions. She began looking at the pairs. Ash and river. Fire, then water. Destruction, then passage.
+
+"It's a sequence of events," Kavya said one evening, reading over her shoulder. "Something burned, and something flowed."
+
+"Or something was burned and carried away," Amara said. "Or the river carried the ash."
+
+"That's three different stories."
+
+"Yes. That's the trouble."
+
+The third word arrived on the anniversary of the second. It was "after." The fourth was "hollow." The fifth, which arrived in the year Amara turned fifty-three, was "bells." Each word was printed on its own sheet and kept in a filing cabinet in the room with no windows, which had slowly come to resemble a small shrine.
+
+By the time the sixth word arrived, the news had leaked. Newspapers ran stories about the signal, most of them lurid. A television program replayed the carrier wave over images of distant stars. A religious group in the south held a vigil that lasted three days and then dissolved into an argument about whether the message was a warning or a prophecy. A few people wrote to the Institute every week, offering their own readings. Amara read all of them. Most were nonsense. A handful were sharp.
+
+One letter came from a retired schoolteacher in Oregon who wrote, in a looping hand: "You are treating this as a puzzle to be solved. But consider that the sender may not be trying to explain anything. They may be grieving. A single word a year is how you speak when you are alone and do not expect an answer."
+
+Amara kept that letter on her desk.
+
+The seventh word was "still." It came on a cold morning in February, and when the sheet arrived, Amara realized she had been holding her breath. She carried it to the window of her office, where the afternoon light came in low and gold across the parking lot, and she read the words in order.
+
+Ash. River. After. Hollow. Bells. Still.
+
+It was almost a sentence. It was almost a poem. She could feel the grammar beneath it, the way a skeleton shows under skin. Something had burned. Something had flowed through the aftermath. Something had been left hollow, and there had been bells, and now there was stillness. A place where a city had been, perhaps. A place where a people had been and then were not, and the only one left to remember them was broadcasting into a sky that would not answer for twenty-two years.
+
+But the grammar still refused her. She did not know whether "still" was an adjective or an adverb, whether the bells had rung before the hollowing or after it, whether the river had carried the ash away or whether the ash had dammed the river. Every reading she tried collapsed under the weight of the next silence.
+
+That night she called Kavya at home.
+
+"I think we're wrong about the rate," Amara said. "We've been assuming they're sending a message. But maybe the rate is part of the message. If you wanted to tell someone something enormous, something that couldn't be carried in a few seconds of sound, you would have to say it slowly. You would have to leave room for them to feel each word before the next one arrived. The silence isn't empty. It's part of the sentence."
+
+Kavya was quiet. Then she said, "So the next word is the one that matters."
+
+"Or the last one. We won't know until it comes."
+
+The eighth word arrived exactly one year after the seventh, as they always did. The technician confirmed the timing twice. When the sheet came down the stairs, it bore a single word that none of them had expected.
+
+"Who?"
+
+Amara read it three times. Then she laughed, a short, startled sound that echoed in the room with no windows, and she realized she had been waiting for it, the way you wait for a stranger to answer a question you have shouted across a crowded street.
+
+"They want to know who we are," she said. "They've been asking the whole time."
+
+The technician looked at her as if she had lost her mind. "How do you answer that in one word?"
+
+Amara sat down at the terminal. The reply would take twenty-two years to arrive, and whatever she chose would be the first thing the sender ever heard from the people of Earth. She thought about it for a long time. She thought about the schoolteacher in Oregon, and the vigil in the south, and the bells, and the ash, and the river that had carried it away. She thought about the silence, which had been part of the message all along.
+
+Then she typed a single word and sent it into the dark.

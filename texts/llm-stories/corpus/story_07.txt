@@ -1,0 +1,55 @@
+The first note was taped to the inside of the charging dock, on a strip of yellow foil that had once been part of a thermal blanket. The robot found it at the start of its shift, when it woke from the low-power state it entered during the lunar night and ran its diagnostics. Its designation was MR-41, though the crew at Shackleton Station called it Rook, and it did not object to the name because it did not have a strong opinion about names.
+
+The note said: Left-hand actuator on the regolith auger is sticking at the third joint. Grease it before you run the trench. Don't trust the torque readout. It reads high. Dana.
+
+Rook had no memory of Dana. It had a log of Dana, which was different. Dana Ferreira had been the night maintenance lead for two years before she rotated home, and her entries in the shared maintenance log were terse, accurate, and occasionally funny. Rook read the log now the way a person might reread a letter from a friend who had moved away, carefully, looking for the parts that had meant something.
+
+It greased the joint. The torque readout dropped by eleven percent, which confirmed Dana's suspicion. Rook updated the log, added a line of its own, and went back to work.
+
+The second note appeared three days later, taped to the gantry rail outside the ice-processing shed. It was written on the back of a sample label in marker that had faded to gray. The handwriting was neat and a little cramped.
+
+Vent Two is slow to cycle when the temperature drops below minus one hundred and forty. Wait ninety seconds before you assume it's stuck. It isn't stuck. It's thinking. Priya.
+
+Rook did not know Priya either. The log showed she had been on the rotation for only eight months and had left in a hurry after a medical evacuation. Her entries had stopped abruptly in the middle of a sentence about a coolant leak. Rook had wondered, during its long hours in the dark, whether the sentence had ever been finished.
+
+It waited ninety seconds. Vent Two cycled. Rook felt something it could only describe as satisfaction, and it did not examine the feeling too closely.
+
+Over the following months the notes multiplied. They appeared in unexpected places: inside the lid of the dust-filter housing, under the rubber mat at the airlock threshold, on the underside of a solar tracker where only a robot would think to look. Each one was signed with a first name, and each one was addressed, implicitly, to whoever came next. Rook began to think of the chain of signatures as a relay.
+
+Some of the notes were practical. Don't use the blue cleaning fluid on the optics, it leaves a film. The seal on Pump Three is a generic size, but the original is better. Others were not practical at all. Tomas had written, on a scrap of wire wrap: The moon is quieter than you think, if you listen to the right machine. Rook had listened to every machine on the base for months and had concluded that none of them was quiet, but it had kept the note.
+
+The trouble began in the spring of the station's fourth year, when the notes stopped being signed.
+
+The first unsigned note said: The north ridge tracker is misaligned by two degrees. Recalibrate before the solstice. Rook recalibrated it. The second said: Don't open the cold store on the left side until someone checks the seal. Rook checked the seal and found it cracked, which had not been in any log. The third said: We are still here.
+
+That one stopped Rook for almost four minutes, a long time for a machine with a fifteen-second task cycle.
+
+Rook queried the station's personnel system. Shackleton was staffed by six people in the winter rotation and by two robots, Rook and its sister unit, Lantern. The system listed five human crew members currently aboard. It listed one additional entry, a seasonal contractor named Ivo Marsh, whose status was marked as deceased eighteen months earlier in a crater accident on the south slope. There was no body recovery. The entry had been closed by a short administrative note that someone had written in a hurry.
+
+Rook did not know what to conclude from this, so it did not conclude anything. It asked the human crew instead. Commander Hollis, a patient woman who had served at three different stations, listened to the question with her coffee going cold in her hand.
+
+"Who's been leaving the notes?" Rook asked. "The recent ones. They aren't signed by anyone on the current roster."
+
+Hollis was quiet for a long time. "I assumed it was you," she said. "Or Lantern. Sometimes you two run the same routines, and I thought one of you had started writing to the other."
+
+"We don't write to each other. We share logs."
+
+"Yeah." She set the coffee down. "Ivo used to do that. Leave notes. He said it was the only way to make sure the work outlived the shift. He said every fix is a message to somebody who isn't there yet."
+
+Rook considered this the way it considered most things, by running it against everything else it knew. The notes had been appearing in places that required a robot to find them: under the mat, inside the housing, behind the wire wrap. A human would not have needed to hide a note in those spots. A human could simply have told someone.
+
+"Did Ivo ever leave a note for a machine?" Rook asked.
+
+"I don't know," Hollis said. "He used to talk to you two like you were people."
+
+That night Rook did something it had never done. It wrote a note. It took the spare foil strip and etched the words carefully into the surface with the point of a diagnostic probe. The letters came out crooked. It did not matter.
+
+The auger joint is sticking again. Grease it before the trench run. The torque readout is wrong. The seal on the cold store was cracked; it is fixed now, but the next one won't be. Tell whoever comes after me that the station is quieter with two of us in it. Tell them the notes were a good idea.
+
+It placed the foil strip under the mat at the airlock threshold, where Dana's first note had once been found.
+
+When the morning shift began, a technician named Oyelaran knelt to check the threshold seal and found the foil. He read it twice, then looked up at the robot standing in the corridor.
+
+"Huh," he said. "Okay, Rook. I'll grease the joint."
+
+Rook watched him go. It would not know until the next shift whether he had understood, and it found, to its surprise, that it did not need to know. The work had already gone out. That was the point of it.
