@@ -1,0 +1,92 @@
+<!doctype html>
+<meta charset="utf-8" />
+<title>KeHoSu</title>
+<style>
+  body { font: 16px/1.5 system-ui, sans-serif; max-width: 44rem; margin: 2rem auto; padding: 0 1rem; }
+  textarea { width: 100%; height: 12rem; font: inherit; }
+  input { font: inherit; }
+  #key { width: 100%; font-family: monospace; }
+  #out { min-height: 1.5rem; color: #b00; }
+</style>
+
+<h1>KeHoSu</h1>
+<p>
+  Mark the text, copy it into another tab, paste it back and read it again.
+  <strong>Sample text</strong> loads a sample passage.
+  Whether the mark survives is a property of the clipboard, not of this page.
+  <strong>Strip</strong> folds every homoglyph back to latin and removes any
+  mark, without a key.
+</p>
+
+<p><label>key <input id="key" /></label> <button id="new">new key</button></p>
+<p>
+  <label>pid <input id="pid" type="number" value="7" min="0" max="255" /></label>
+  <label>uid <input id="uid" type="number" value="1312" min="0" /></label>
+</p>
+<textarea id="text" placeholder="Paste text here."></textarea>
+<p>
+  <button id="sample">Sample text</button>
+  <button id="mark">Mark</button>
+  <button id="read">Read</button>
+  <button id="strip">Strip</button>
+</p>
+<p id="out"></p>
+<p id="cap"></p>
+
+<script type="module">
+  const $ = (id) => document.getElementById(id);
+  const say = (m) => ($("out").textContent = m);
+  const run = (f) => { try { say(f() ?? ""); } catch (e) { say(e); } };
+
+  let keygen, embed, extract, strip, capacity;
+  try {
+    const wasm = await import("./pkg/kehosu.js");
+    await wasm.default();
+    ({ keygen, embed, extract, strip, capacity } = wasm);
+  } catch (e) {
+    for (const id of ["new", "mark", "read", "strip"])
+      $(id).disabled = true;
+    say(
+      location.protocol === "file:"
+        ? "Open this over HTTP, not from the filesystem: python3 -m http.server -d www"
+        : "The WebAssembly module is not built. Run: wasm-pack build --target web --out-dir www/pkg"
+    );
+  }
+
+  const SAMPLES = [
+    ["Austen, Pride and Prejudice",
+     "Occupied in observing Mr. Bingley’s attention to her sister, Elizabeth was far from suspecting that she was herself becoming an object of some interest in the eyes of his friend. Mr. Darcy had at first scarcely allowed her to be pretty: he had looked at her without admiration at the ball; and when they next met, he looked at her only to criticise. But no sooner had he made it clear to himself and his friends that she had hardly a good feature in her face, than he began to find it was rendered uncommonly intelligent by the beautiful expression of her dark eyes. To this discovery succeeded some others equally mortifying. Though he had detected with a critical eye more than one failure of perfect symmetry in her form, he was forced to acknowledge her figure to be light and pleasing; and in spite of his asserting that her manners were not those of the fashionable world, he was caught by their easy playfulness."],
+    ["Darwin, On the Origin of Species",
+     "I have discussed the probable origin of domestic pigeons at some, yet quite insufficient, length; because when I first kept pigeons and watched the several kinds, knowing well how true they bred, I felt fully as much difficulty in believing that they could ever have descended from a common parent, as any naturalist could in coming to a similar conclusion in regard to the many species of finches, or other large groups of birds, in nature. One circumstance has struck me much; namely, that all the breeders of the various domestic animals and the cultivators of plants, with whom I have ever conversed, or whose treatises I have read, are firmly convinced that the several breeds to which each has attended, are descended from so many aboriginally distinct species. Ask, as I have asked, a celebrated raiser of Hereford cattle, whether his cattle might not have descended from long horns, and he will laugh you to scorn. I have never met a pigeon, or poultry, or duck, or rabbit fancier, who was not fully convinced that each main breed was descended from a distinct species."],
+    ["Hamilton, The Federalist No. 7",
+     "Perhaps the greatest proportion of wars that have desolated the earth have sprung from this origin. This cause would exist among us in full force. We have a vast tract of unsettled territory within the boundaries of the United States. There still are discordant and undecided claims between several of them, and the dissolution of the Union would lay a foundation for similar claims between them all. It is well known that they have heretofore had serious and animated discussion concerning the rights to the lands which were ungranted at the time of the Revolution, and which usually went under the name of crown lands. The States within the limits of whose colonial governments they were comprised have claimed them as their property, the others have contended that the rights of the crown in this article devolved upon the Union; especially as to all that part of the Western territory which, either by actual possession, or through the submission of the Indian proprietors, was subjected to the jurisdiction of the king of Great Britain, till it was relinquished in the treaty of peace."],
+  ];
+  let sample = 0;
+
+  $("sample").onclick = () => {
+    const [title, text] = SAMPLES[sample];
+    sample = (sample + 1) % SAMPLES.length;
+    $("text").value = text;
+    showCapacity();
+    say(title);
+  };
+
+  if (keygen) $("key").value = keygen();
+  $("new").onclick = () => ($("key").value = keygen());
+  $("mark").onclick = () => run(() => {
+    $("text").value = embed($("key").value, +$("pid").value, +$("uid").value, $("text").value);
+    return "marked";
+  });
+  $("read").onclick = () => run(() => extract($("key").value, $("text").value));
+  $("strip").onclick = () => run(() => {
+    $("text").value = strip($("text").value);
+    return "stripped";
+  });
+
+  const showCapacity = () => {
+    const text = $("text").value;
+    $("cap").textContent = capacity && text.trim() ? capacity(text) : "";
+  };
+  $("text").oninput = showCapacity;
+  showCapacity();
+</script>
